@@ -1,0 +1,8 @@
+data/private/
+outputs/
+*.mp4
+*.mov
+*.jpg
+*.jpeg
+*.png
+.DS_Store
