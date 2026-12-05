@@ -15,7 +15,4 @@ face with my own using FaceFusion running locally. No models were trained.
 4. Ran the swap and exported the result.
 
 ## Results
-- Presentation video: LINK_HERE
-- Final video: LINK_HERE
-
 Note: the final video is an AI-generated face swap made for coursework.
